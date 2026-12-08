@@ -4,7 +4,7 @@ Kaguya: Escape from the Moon is a 3D mobile endless runner (almost endless) in w
 The ultimate goal is to reach Earth, which is 384,399 km away. Collecting stars along the way allows players to purchase new skins.
 
 Core features:
--- Three-lane movement system
+- Three-lane movement system
 - Randomized road segment selection
 - Object pooling
 - Progressive difficulty
