@@ -19,9 +19,7 @@ The main theme was composed by Kyra van Meijl (8-bit Space Music).
 
 ## Gameplay
 
-[![Watch Gameplay](https://youtube.com/shorts/HDnha3VJ9ew)](https://youtube.com/shorts/HDnha3VJ9ew)
-
-
+[![Watch Gameplay](https://img.youtube.com/vi/HDnha3VJ9ew/maxresdefault.jpg)](https://www.youtube.com/watch?v=HDnha3VJ9ew)
 
 
 
