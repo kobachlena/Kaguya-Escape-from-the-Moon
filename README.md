@@ -21,7 +21,9 @@ The main theme was composed by Kyra van Meijl (8-bit Space Music).
 
 [![Watch Gameplay](https://img.youtube.com/vi/HDnha3VJ9ew/maxresdefault.jpg)](https://youtube.com/shorts/HDnha3VJ9ew)
 
+## Download
 
+[Download Kaguya v1.0.0 (Android)](https://github.com/kobachlena/Kaguya-Escape-from-the-Moon/releases/tag/v1.0.0)
 
 
 
