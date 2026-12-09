@@ -1,5 +1,5 @@
-# Kaguya-Escape-from-the-Moon
-Kaguya: Escape from the Moon is a 3D mobile endless runner (almost endless) in which players take on the role of Kaguya, a princess who has built a road from the Moon to Earth. However, her parents don't want her to leave, so they have placed torii (traditional red Japanese gates) along the road to stop her.
+# Kaguya! Escape from the Moon
+"Kaguya! Escape from the Moon" is a 3D mobile endless runner (almost endless) in which players take on the role of Kaguya, a princess who has built a road from the Moon to Earth. However, her parents don't want her to leave, so they have placed torii (traditional red Japanese gates) along the road to stop her.
 
 The ultimate goal is to reach Earth, which is 384,399 km away. Collecting stars along the way allows players to purchase new skins.
 
